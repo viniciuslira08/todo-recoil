@@ -9,3 +9,4 @@
 - Criados os componentes `FormularioTarefa`, `FiltroTarefas`, `ItemTarefa` e `ListaTarefas`.
 - Configurado o `RecoilRoot` em `src/main.jsx`.
 - Validado o funcionamento de adicionar, concluir, filtrar e remover tarefas, além do layout em diferentes resoluções.
+- Substituído o README padrão do Vite por uma descrição do projeto e instruções para executá-lo.
